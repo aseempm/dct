@@ -1,0 +1,17 @@
+{
+    "id": "fullstack",
+    "version": "0.0.1",
+    "name": "Fullstack Dev Container",
+    "Description": "Bun, Rust & Postgres",
+    "options": {
+        "postgresVersion": {
+            "type": "string",
+            "default": "18",
+            "description": "Postgres version to install",
+            "enum": [
+                "18",
+                "19"
+            ]
+        }
+    }
+}
