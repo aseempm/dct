@@ -1,7 +1,7 @@
 
 # Fullstack Dev Container (fullstack)
 
-
+Bun, Rust & Postgres
 
 ## Options
 
