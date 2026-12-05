@@ -1,0 +1,17 @@
+{
+    "name": "Fullstack Dev Container",
+    "dockerComposeFile": "docker-compose.yaml",
+    "service": "app",
+    "workspaceFolder": "/workspace",
+    "features": {
+        "ghcr.io/aseempm/dcf/bun:latest": {},
+        "ghcr.io/devcontainers/features/rust:latest": {}
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "esbenp.prettier-vscode"
+            ]
+        }
+    }
+}
